@@ -64,8 +64,8 @@ function GigDetails() {
   }
   
   
-  if (!gig) return <p>Loading...</p>;
   
+  if (!gig || !user) return <div className=" flex items-center justify-center min-h-screen">  PLease Login...</div>;
 
   return (
     <div className="flex px-6 py-5 flex-col items-center justify-center gap-4 bg-blue-100 min-h-screen">
@@ -75,8 +75,7 @@ function GigDetails() {
         <p className="text-xl font-semibold">Budget: ₹{gig.budget}</p>
         {user?._id !== gig.ownerId._id && (
              <Button onClick={()=>setPopUp(true)} size={"default"}  className=" bg-green-600  text-lg font-semibold">
-              {user?._id}
-              <p></p>
+            
            
               Place Bid</Button> 
         
