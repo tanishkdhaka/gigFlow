@@ -45,7 +45,7 @@ async function acceptBid(bidId:string){
      {bids.map((bid:Bid) => (
           <div key={bid._id} className=" border-2 border-green-500 bg-white  p-3 bo rounded-lg flex flex-col gap-2">
             <h2 className="font-semibold text-xl">Bid Amount: ₹{bid.amount}</h2>
-            {bid._id}
+  
             <p className="text-sm ">Message: {bid.message}</p>
             <p className="text-lg font-semibold opacity-96">By User ID: {bid.bidderId.email} </p>
          
